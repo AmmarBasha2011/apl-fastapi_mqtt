@@ -1,0 +1,20 @@
+{
+  "name": "fastapi_mqtt",
+  "package": "fastapi-mqtt",
+  "version": "1.0.0",
+  "title": "مكتبة fastapi_mqtt — مكتبة fastapi_mqtt للغة APL للغة APL",
+  "description": "مكتبة fastapi_mqtt للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_mqtt.",
+  "entry": "fastapi_mqtt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastapi-mqtt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastapi_mqtt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_mqtt"
+}
