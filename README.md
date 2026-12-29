@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة fastapi_mqtt للغة APL
 
 مكتبة fastapi_mqtt للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fastapi_mqtt`.
